@@ -122,7 +122,7 @@ export default function MealsView() {
             autoComplete="off"
           />
 
-          <label className="meals-view-label" htmlFor="meal-ingredient-input">
+          <label className="meals-view-label meals-view-label--1" htmlFor="meal-ingredient-input">
             Ingredientes
           </label>
           <div className="meals-view-ingredient-row">
@@ -172,7 +172,7 @@ export default function MealsView() {
           </button>
         </div>
         <div className="meals-view-col meals-view-col--instructions">
-          <label className="meals-view-label" htmlFor="meal-instructions">
+          <label className="meals-view-label meals-view-label--2" htmlFor="meal-instructions">
             Instrucciones
           </label>
           <textarea
